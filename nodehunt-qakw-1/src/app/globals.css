@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+  color: white;
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background: linear-gradient(
+    to bottom,
+    #4b3225,
+    #70563c,
+    #5a6070,
+    #3d4d70,
+    #2b3350
+  );
+}
+
+/* Scrollbar gradient (dark subtle orange → blue) */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    to bottom,
+    #5e3a2f,
+    /* dark muted orange-brown */ #87684a,
+    /* soft earthy beige */ #6f7c8d,
+    /* muted grey-blue */ #3b4e6b /* deep night blue */
+  );
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e1d26; /* matches your dark base */
+}
